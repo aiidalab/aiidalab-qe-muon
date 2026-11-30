@@ -18,10 +18,10 @@ keywords = ["aiidalab", "plugin","muon"]
 requires-python = ">=3.12"
 dependencies = [
     "aiida-core>=2.8,<3",
-    "aiida-muon @ git+https://github.com/mikibonacci/aiida-muon.git@new_deps",  # TODO: back to @main once new_deps is merged
+    "aiida-muon==1.2.0",
     "pymatgen>=2023.9.25",
     "aiida-shell>=0.7",
-    "undi[undi] @ git+https://github.com/mikibonacci/undi.git@shelljobs",  # TODO: back to bonfus/undi@main once merged
+    "undi==1.1",
     "pybind11"
 ]
 
